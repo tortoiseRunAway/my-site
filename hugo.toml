@@ -1,0 +1,28 @@
+baseURL = 'https://your-site.pages.dev/'
+languageCode = 'zh-cn'
+title = '我的空间'
+theme = 'PaperMod'
+
+[params]
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+
+  [params.homeInfoParams]
+    Title = '👋 欢迎来到我的空间'
+    Content = '这里记录我的想法和故事'
+
+[[params.socialIcons]]
+  name = 'github'
+  url = 'https://github.com/'
+
+[outputs]
+  home = ['HTML', 'RSS']
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
